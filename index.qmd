@@ -1,11 +1,31 @@
 ---
-title: "katie-white-13"
+title: "Katie White"
+image: kwhite_Professional Headshot_2023 copy.png
+about: 
+  template: trestles 
+  image-shape: round
+  image-width: 15em
+  links: 
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/kathrynanwhite/ 
+    - text: Email 
+      href: katie.white1337@gmail.com 
 ---
 
-This is a Quarto website.
+**Professional Summary:**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Emerging professional in the field of Ecosystem Science and Sustainability, I seek to utilize my knowledge of climate science, climate policy, and urban ecology along with my skills in data analysis, technical report writing, and science communication to contribute to climate adaptation planning initiatives. In my urban ecological management work, I have successfully crafted and implemented climate adaptation strategies among urban honeybee colonies with yearly colony survival rates of 60% or more over the past five years. I aim to expand upon my urban ecological management experience to identify, evaluate, and implement climate-adaptive management and community-engagement strategies within local communities based on current climate science, environmental justice, and risk management principles.
 
-```{r}
-1 + 1
-```
+**Education:**
+
+Professional Science Master's in Ecosystem Science and Sustainability, 2026-2027
+
+Colorado State University. Fort Collins, CO
+
+- Focus: Climate Adaptation and Risk Management
+
+Bachelor of Arts in Environmental Studies, 2015-2019
+
+Ithaca College. Ithaca, NY
+
+- Minor: Outdoor Pursuits
