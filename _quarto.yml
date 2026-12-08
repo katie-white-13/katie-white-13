@@ -3,21 +3,27 @@ project:
   output-dir: docs
 
 website:
-  title: "katie-white-13"
+  title: "Katie White"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - Writing.qmd
+      - href: about.qmd
+        text: About 
+      - href: Projects.qmd
+        text: Projects
+      - href: Writing.qmd
+        text: Writing
+      - href: Resume.qmd
+        text: Resume 
+      
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: styles.scss
+    mainfont: Lato
     toc: true
+    page-layout: full 
 
 editor: visual
 

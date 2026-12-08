@@ -2,14 +2,17 @@
 title: "Katie White"
 image: kwhite_Professional Headshot_2023 copy.png
 about: 
-  template: trestles 
+  template: trestles
   image-shape: round
   image-width: 15em
   links: 
-    - text: LinkedIn
+    - icon: linkedin 
+      text: LinkedIn
       href: https://www.linkedin.com/in/kathrynanwhite/ 
-    - text: Email 
-      href: katie.white1337@gmail.com 
+      target: _blank
+    - icon: envelope
+      text: Email 
+      href: mailto:katie.white1337@gmail.com 
 ---
 
 **Professional Summary:**

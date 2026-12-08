@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+
+// Import Fonts 
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+// Colors
+$dark-emerald: #246A51;
+$dry-sage: #CAD593;
+$taupe-gray: #7A6563;
+$soft-blush: #FBDBDA;
+$dark-coffee: #412722;
+$pale-sky: #C4D7F2;
+
+// Base document colors
+$navbar-bg: $dark-emerald; // navbar
+$navbar-fg: $soft-blush; // navbar foreground elements
+$navbar-hl: $pale-sky; // highlight color when hovering over navbar links
+$body-bg: $dry-sage; // page background 
+$body-color: $dark-coffee; // page text 
+$footer-bg: $soft-blush; // footer 
+$link-color: $taupe-gray; // hyperlinks 
+
+// Inline code
+$code-bg: $soft-blush; // inline code background color
+$code-color: $dark-coffee; // inline code text color
