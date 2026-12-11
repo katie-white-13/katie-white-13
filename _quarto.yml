@@ -14,16 +14,19 @@ website:
         text: Projects
       - href: Writing.qmd
         text: Writing
-      - href: Resume.qmd
+      - href: Media/Kathryn_White_Resume.pdf
         text: Resume 
+        target: _blank
       
 
 format:
   html:
     theme: styles.scss
+    css: styles.css
     mainfont: Lato
     toc: true
     page-layout: full 
+    link-external-newwindow: true
 
 editor: visual
 

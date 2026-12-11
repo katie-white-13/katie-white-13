@@ -74,6 +74,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -110,7 +111,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Writing</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./Resume.html"> 
+    <a class="nav-link" href="./Media/Kathryn_White_Resume.pdf" target="_blank"> 
 <span class="menu-text">Resume</span></a>
   </li>  
 </ul>
@@ -126,18 +127,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles column-page">
-  <div class="about-entity">
-    <img src="kwhite_Professional Headshot_2023 copy.png" class="about-image
+<div class="quarto-about-jolla column-page">
+  <img src="Images/kwhite_Professional Headshot_2023 copy.png" class="about-image
   round " style="height: 15em; width: 15em;">
-<header id="title-block-header" class="quarto-title-block default">
+ <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Katie White</h1>
 </div>
 <div class="quarto-title-meta column-page">
   </div>
-</header>
-    <div class="about-links">
+</header><main class="content column-page" id="quarto-document-content">
+<p><strong>Hi there!</strong></p>
+<p>My name is Kathryn (Katie) White–welcome to my personal website! I am currently a Professional Science Master’s Student studying Ecosystem Science and Sustainability at Colorado State University. My passion (and degree focus) is Climate Adaptation and Risk Management. My goal is to use environmental data science, climate science, and climate policy analysis skills to assist communities in mitigating against and adapting to the impacts of climate change. Read more about my professional goals and background, my musical side gigs, and what I do for fun on my <a href="./about.html">About</a> page!</p>
+
+
+</main> 
+  <hr class="about-sep">
+   <div class="about-links">
   <a href="https://www.linkedin.com/in/kathrynanwhite/" class="about-link" rel="" target="_blank">
     <i class="bi bi-linkedin"></i>
      <span class="about-link-text">LinkedIn</span>
@@ -146,25 +152,11 @@ ul.task-list li input[type="checkbox"] {
     <i class="bi bi-envelope"></i>
      <span class="about-link-text">Email</span>
   </a>
+  <a href="https://github.com/katie-white-13" class="about-link" rel="" target="">
+    <i class="bi bi-github"></i>
+     <span class="about-link-text">Github</span>
+  </a>
 </div>
-  </div>
-  <div class="about-contents"><main class="content column-page" id="quarto-document-content">
-<p><strong>Professional Summary:</strong></p>
-<p>Emerging professional in the field of Ecosystem Science and Sustainability, I seek to utilize my knowledge of climate science, climate policy, and urban ecology along with my skills in data analysis, technical report writing, and science communication to contribute to climate adaptation planning initiatives. In my urban ecological management work, I have successfully crafted and implemented climate adaptation strategies among urban honeybee colonies with yearly colony survival rates of 60% or more over the past five years. I aim to expand upon my urban ecological management experience to identify, evaluate, and implement climate-adaptive management and community-engagement strategies within local communities based on current climate science, environmental justice, and risk management principles.</p>
-<p><strong>Education:</strong></p>
-<p>Professional Science Master’s in Ecosystem Science and Sustainability, 2026-2027</p>
-<p>Colorado State University. Fort Collins, CO</p>
-<ul>
-<li>Focus: Climate Adaptation and Risk Management</li>
-</ul>
-<p>Bachelor of Arts in Environmental Studies, 2015-2019</p>
-<p>Ithaca College. Ithaca, NY</p>
-<ul>
-<li>Minor: Outdoor Pursuits</li>
-</ul>
-
-
-</main></div>
 </div>
  <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -247,6 +239,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

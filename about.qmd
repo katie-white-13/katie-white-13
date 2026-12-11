@@ -2,8 +2,42 @@
 title: "About"
 ---
 
-About this site
+### **Professional Summary**
 
-```{r}
-1 + 1
-```
+::: {.project-grid}
+
+::: {.project-card}
+
+Emerging professional in the field of Ecosystem Science and Sustainability, I seek to utilize my knowledge of climate science, climate policy, and urban ecology along with my skills in data analysis, technical report writing, and science communication to contribute to climate adaptation planning initiatives. In my urban ecological management work, I have successfully crafted and implemented climate adaptation strategies among urban honeybee colonies with yearly colony survival rates of 60% or more over the past five years. I aim to expand upon my urban ecological management experience to identify, evaluate, and implement climate-adaptive management and community-engagement strategies within local communities based on current climate science, environmental justice, and risk management principles.
+:::
+
+::: 
+
+### **Education**
+
+::: {.project-grid}
+
+::: {.project-card}
+
+**Professional Science Master's in Ecosystem Science and Sustainability, 2026-2027**
+
+Colorado State University. Fort Collins, CO
+
+- Focus: Climate Adaptation and Risk Management
+:::
+
+
+::: {.project-card}
+
+**Bachelor of Arts in Environmental Studies, 2015-2019**
+
+Ithaca College. Ithaca, NY
+
+- Minor: Outdoor Pursuits
+::: 
+
+::: 
+
+### Side Hustle
+
+### For Fun

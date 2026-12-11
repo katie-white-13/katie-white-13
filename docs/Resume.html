@@ -6,9 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Katie White">
 
-<title>Resume – Katie White</title>
+<title>resume – Katie White</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -76,6 +75,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -112,7 +112,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Writing</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./Resume.html" aria-current="page"> 
+    <a class="nav-link" href="./Media/Kathryn_White_Resume.pdf" target="_blank"> 
 <span class="menu-text">Resume</span></a>
   </li>  
 </ul>
@@ -130,33 +130,22 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Resume</h1>
-</div>
+<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
-<div class="quarto-title-meta column-page">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Katie White </p>
-          </div>
-  </div>
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
+<hr>
+<hr>
+<p><strong>Kathryn White</strong> Denver, CO. 80206 ● katie.white1337@gmail.com ● 607-220-4938 ● www.linkedin.com/in/kathrynanwhite</p>
+<p><strong>SUMMARY</strong> Emerging professional in the field of Ecosystem Science and Sustainability, I seek to utilize my knowledge of climate science, climate policy, and urban ecology along with my skills in data analysis, technical report writing, and science communication to contribute to climate adaptation planning initiatives. In my urban ecological management work, I have successfully crafted and implemented climate adaptation strategies among urban honeybee colonies with yearly colony survival rates of 60% or more over the past five years. I aim to expand upon my urban ecological management experience to identify, evaluate, and implement climate adaptive land management and community-engagement strategies within local communities based on current climate science, environmental justice, and risk management principles.</p>
+<p><strong>TECHNICAL SKILLS</strong> ● Microsoft and Google Suite proficiency ● Data analysis and management using RStudio ● Mapping using ArcGIS and QGIS basic understanding ● Communication, data management, and report delivery ● Science communication using creative and social media platforms Canva and LinkedIn</p>
+<p><strong>APICULTURALIST PROFESSIONAL EXPERIENCE</strong> Senior Beekeeper September 2023-May 2026 Free Range Beehives. Denver, CO.</p>
+<p>● Organized and executed weekly hive maintenance schedules for 70+ beehives belonging to over 25 clients ● Communicated with CEO about hive conditions, beekeeping methods, route logistics, and client concerns ● Managed hive data using Google Sheets and HiveTracks ● Generated 25+ quarterly hive reports via Canva to communicate hive status and inspection objectives to clients ● Generated educational articles about beekeeping to be published for lay audiences via email and LinkedIn Operations Management December 2020-June 2023 The Best Bees Company. Denver, CO.</p>
+<p>● Coordinated daily communication among departments to address schedule, interpersonal, and financial concerns ● Organized daily, weekly, and monthly work schedules for five employees ● Led weekly team meetings focusing on beekeeping priorities, safety protocols, and company policy updates ● Managed interpersonal dynamics between five staff members through weekly feedback sessions ● Trained new and returning beekeepers, covering company field beekeeping practices and shop protocols ● Analyzed annual data from over 60 hives to generate a comprehensive 9-page end-of-year hive health report</p>
+<p><strong>CONSERVATION AND OUTDOOR EDUCATION PROFESSIONAL EXPERIENCE</strong> Small Tree Care November 2020-July 2021 City of Aurora Forestry. Aurora, CO. ● Planted, pruned, monitored, removed, and watered 100+ small city trees throughout the city of Aurora ● Operated power tools and heavy machinery daily (e.g.&nbsp;chainsaws, stump grinders, chip trucks, and wood chippers) ● Oversaw tree site safety while leading formerly incarcerated individuals in the Ready to Work Program AmeriCorps Service Member June 2020-September 2020 Southwest Conservation Corps. Durango, CO.</p>
+<p>● Built and maintained front and backcountry trails while incorporating landscape features to minimize impact ● Created a supportive work environment with five crew members while working in the Colorado backcountry ● Collaborated with project partners like the U.S. Forest Service, Montezuma County, and private ranch owners Assistant Instructor June 2019-November 2019 Chesapeake Bay Outward Bound School. Baltimore, MD. ● Ensured the physical and emotional safety of student groups during single and multi-day outdoor activities ● Collaborated with staff to design programs for participants of varying ages and socioeconomic backgrounds ● Developed leadership and outdoor skill curricula, planned routes, organized equipment, and taught lessons RELEVANT COURSEWORK Environmental Data Science Applications Fall 2026 Colorado State University. Fort Collins, CO. ● Utilize basic code, file, and data management skills to effectively analyze datasets of various sizes in R ● Apply linear regression, basic machine learning, and trend analysis techniques to reveal patterns in data ● Distinguish and select appropriate levels of analysis and code complexity to answer questions about data Global Climate Change Fall 2026 Colorado State University. Fort Collins, CO. ● Explain the concepts of climate forcing, sensitivity, feedback, and physical mechanisms of climate change ● Understand the principles, strengths, and weaknesses of global climate models based on current literature ● Anticipate and explain the risks and impacts of anthropogenic climate change on ecosystems and society</p>
+<p><strong>EDUCATION</strong> Professional Science Master, Ecosystem Science and Sustainability Fall 2026 - Present Colorado State University. Fort Collins, CO. Degree Focus: Climate Adaptation and Risk Management Bachelor of Arts in Environmental Studies May 2019 Ithaca College. Ithaca, NY. Minor: Outdoor Pursuits GPA: 3.90 ● Graduated Summa cum Laude ● Phi Kappa Phi Honor Society ● Oracle Honor Society</p>
 
 
 
@@ -248,6 +237,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

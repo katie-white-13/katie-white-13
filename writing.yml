@@ -1,0 +1,29 @@
+- title: "How Climate Change Affects Bees and Beekeeping in North America"
+  description: "Educational article I wrote for Free Range Beehives. Published on LinkedIn in August 2025."
+  path: "https://www.linkedin.com/pulse/hive-always-wondered-how-does-climate-change-affect-m7i6c/?trackingId=SUcNV2vHPrcFGq4OoPgMXw%3D%3D" 
+  image: Images/winter_apiary.jpeg
+  categories: [Educational]
+
+- title: "Varroa Mites: What Are They and How to Manage Them"
+  description: "Educational article I wrote for Free Range Beehives. Published on LinkedIn in October 2025."
+  path: "https://www.linkedin.com/pulse/hive-always-wondered-varroa-mites-what-how-manage-emjrc/?trackingId=4X3jZY9FWrep%2Frj2BwPz3A%3D%3D" 
+  image: Images/bees_on_honeyframe.jpg
+  categories: [Educational]
+  
+- title: "Different Approaches of Beekeeping"
+  description: "Educational article I wrote for Free Range Beehives. Published on LinkedIn in February 2025."
+  path: "https://www.linkedin.com/pulse/hive-always-wondered-freerangebeehives-7pivc/?trackingId=cinGldxaQUVqx22Lf1jLaw%3D%3D"
+  image: Images/katie_beekeeping.jpeg
+  categories: [Educational]
+  
+- title: "How Fungi Can Help Honeybees Flourish"
+  description: "Educational article I wrote for The Best Bees Company about using fungi as a treatment for varroa mites. Published on company website in February 2022." 
+  image: Images/fungi.JPG
+  path: "https://bestbees.com/fungi-and-honey-bees/"
+  categories: [Educational]
+  
+- title: "The Reappearing Traces of the Ithaca Gun Factory"
+  description: "This is a creative nonfiction piece I wrote as my final assignment for an Environmental Contamination class I took at Ithaca College. The story blends creative dialogue with nonfiction accounts of the history of lead contamination at Ithaca Falls in Ithaca, NY."
+  image: Images/Ithacagunfactory.png
+  path: Media/IthacaGunFactory.pdf
+  categories: [Creative]

@@ -1,4 +1,73 @@
 ---
-title: "Resume"
-author: "Katie White"
+
 ---
+
+**Kathryn White**
+Denver, CO. 80206 ● katie.white1337\@gmail.com ● 607-220-4938 ● www.linkedin.com/in/kathrynanwhite
+
+**SUMMARY**
+Emerging professional in the field of Ecosystem Science and Sustainability, I seek to utilize my knowledge of climate science, climate policy, and urban ecology along with my skills in data analysis, technical report writing, and science communication to contribute to climate adaptation planning initiatives. In my urban ecological management work, I have successfully crafted and implemented climate adaptation strategies among urban honeybee colonies with yearly colony survival rates of 60% or more over the past five years. I aim to expand upon my urban ecological management experience to identify, evaluate, and implement climate adaptive land management and community-engagement strategies within local communities based on current climate science, environmental justice, and risk management principles.
+
+**TECHNICAL SKILLS**
+● Microsoft and Google Suite proficiency
+● Data analysis and management using RStudio
+● Mapping using ArcGIS and QGIS basic understanding
+● Communication, data management, and report delivery
+● Science communication using creative and social media platforms Canva and LinkedIn
+
+**APICULTURALIST PROFESSIONAL EXPERIENCE**
+Senior Beekeeper September 2023-May 2026
+Free Range Beehives. Denver, CO.
+
+● Organized and executed weekly hive maintenance schedules for 70+ beehives belonging to over 25 clients
+● Communicated with CEO about hive conditions, beekeeping methods, route logistics, and client concerns
+● Managed hive data using Google Sheets and HiveTracks
+● Generated 25+ quarterly hive reports via Canva to communicate hive status and inspection objectives to clients
+● Generated educational articles about beekeeping to be published for lay audiences via email and LinkedIn
+Operations Management December 2020-June 2023
+The Best Bees Company. Denver, CO.
+
+● Coordinated daily communication among departments to address schedule, interpersonal, and financial concerns
+● Organized daily, weekly, and monthly work schedules for five employees
+● Led weekly team meetings focusing on beekeeping priorities, safety protocols, and company policy updates
+● Managed interpersonal dynamics between five staff members through weekly feedback sessions
+● Trained new and returning beekeepers, covering company field beekeeping practices and shop protocols
+● Analyzed annual data from over 60 hives to generate a comprehensive 9-page end-of-year hive health report
+
+**CONSERVATION AND OUTDOOR EDUCATION PROFESSIONAL EXPERIENCE**
+Small Tree Care November 2020-July 2021
+City of Aurora Forestry. Aurora, CO.
+● Planted, pruned, monitored, removed, and watered 100+ small city trees throughout the city of Aurora
+● Operated power tools and heavy machinery daily (e.g. chainsaws, stump grinders, chip trucks, and wood chippers)
+● Oversaw tree site safety while leading formerly incarcerated individuals in the Ready to Work Program
+AmeriCorps Service Member June 2020-September 2020
+Southwest Conservation Corps. Durango, CO.
+
+● Built and maintained front and backcountry trails while incorporating landscape features to minimize impact
+● Created a supportive work environment with five crew members while working in the Colorado backcountry
+● Collaborated with project partners like the U.S. Forest Service, Montezuma County, and private ranch owners
+Assistant Instructor June 2019-November 2019
+Chesapeake Bay Outward Bound School. Baltimore, MD.
+● Ensured the physical and emotional safety of student groups during single and multi-day outdoor activities
+● Collaborated with staff to design programs for participants of varying ages and socioeconomic backgrounds
+● Developed leadership and outdoor skill curricula, planned routes, organized equipment, and taught lessons
+RELEVANT COURSEWORK
+Environmental Data Science Applications Fall 2026
+Colorado State University. Fort Collins, CO.
+● Utilize basic code, file, and data management skills to effectively analyze datasets of various sizes in R
+● Apply linear regression, basic machine learning, and trend analysis techniques to reveal patterns in data
+● Distinguish and select appropriate levels of analysis and code complexity to answer questions about data
+Global Climate Change Fall 2026
+Colorado State University. Fort Collins, CO.
+● Explain the concepts of climate forcing, sensitivity, feedback, and physical mechanisms of climate change
+● Understand the principles, strengths, and weaknesses of global climate models based on current literature
+● Anticipate and explain the risks and impacts of anthropogenic climate change on ecosystems and society
+
+**EDUCATION**
+Professional Science Master, Ecosystem Science and Sustainability Fall 2026 - Present
+Colorado State University. Fort Collins, CO.
+Degree Focus: Climate Adaptation and Risk Management
+Bachelor of Arts in Environmental Studies May 2019
+Ithaca College. Ithaca, NY.
+Minor: Outdoor Pursuits
+GPA: 3.90 ● Graduated Summa cum Laude ● Phi Kappa Phi Honor Society ● Oracle Honor Society

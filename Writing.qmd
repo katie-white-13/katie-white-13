@@ -1,4 +1,30 @@
 ---
 title: "Writing"
-author: "Katie White"
+listing:
+  - id: educational
+    contents: writing.yml
+    type: grid
+    grid-columns: 3
+    include:
+      categories: "Educational"
+      
+  - id: creative 
+    contents: writing.yml
+    type: grid
+    grid-columns: 3
+    include:
+      categories: "Creative"
 ---
+
+## Educational Articles and Blog Posts
+
+::: {#educational}
+:::
+
+
+## Creative Environmental Nonfiction
+
+::: {#creative}
+:::
+
+
